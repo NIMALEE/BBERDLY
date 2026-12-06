@@ -14,7 +14,7 @@
 
 ###
 
-[Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ht3322yo6f27kbu63bcxgxwk2a)
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ht3322yo6f27kbu63bcxgxwk2a)
 
 ###
 
