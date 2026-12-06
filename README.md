@@ -1,33 +1,23 @@
-<p data-importer="text" align="center">ᴘᴏɴʏᴛᴏᴡɴ'ꜱ ᴏɴᴇ ᴀɴᴅ ᴏɴʟʏ ʙᴇʀᴅʟʏ !!!</p>
+<br clear="both">
+
+<p data-importer="text" align="center">𓆞 .⋆𓆝 𓆟 𓆞⋆. 𓆝</p>
 
 ###
 
 <div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="https://media.discordapp.net/attachments/1249192159148507136/1533551789553746141/DpLAAAABklEQVQDAF7UQwdSAAd2AAAAAElFTkSuQmCC.png?ex=6a78cfe6&is=6a777e66&hm=d7fd79d0c1bf5e44775955555cedfc1fbf684d341c3f1436e50b67612f7fe351&=&format=webp&quality=lossless&width=1024&height=283"  />
+  <img data-importer="image" height="368" src="https://external-preview.redd.it/review-am-i-nima-provides-an-unnerving-yet-fascinating-v0-Z3R4Ev8b2rVlA8THBFrwZwNuKywIicAqFX3_irKomao.jpeg?auto=webp&s=ddf27f0d1229ec8ffb6a8deac62910518c70ab62"  />
 </div>
 
 ###
 
-<p data-importer="text" align="center">ɪ ᴇɴᴊᴏʏ ᴍᴀᴛʜᴇᴍᴀᴛɪᴄꜱ, ꜱᴄɪᴇɴᴄᴇ, ᴀɴᴅ ᴛᴀʟᴋɪɴɢ ᴡɪᴛʜ ᴍʏ ꜰʀɪᴇɴᴅꜱ. ᴀꜱ ᴡᴇʟʟ ᴀꜱ ᴠɪᴅᴇᴏ ɢᴀᴍᴇꜱ!</p>
+<p data-importer="text" align="center">𝘵𝘩𝘦 𝘭𝘢𝘴𝘵 𝘵𝘩𝘪𝘯𝘨 𝘺𝘰𝘶 𝘧𝘦𝘦𝘭 𝘪𝘴 𝘢 𝘥𝘦𝘴𝘪𝘳𝘦 𝘵𝘰 𝘣𝘦 𝘩𝘦𝘭𝘥 𝘣𝘺 𝘺𝘰𝘶𝘳 𝘮𝘰𝘵𝘩𝘦𝘳 𝘢𝘨𝘢𝘪𝘯.</p>
 
 ###
 
-<div data-importer="image" align="center">
-  <img data-importer="image" height="200" src="https://media.discordapp.net/attachments/1249192159148507136/1533557110657253386/wXnaBQAAAAZJREFUAwDygkdLJoo7dgAAAABJRU5ErkJggg.png?ex=6a7ec39b&is=6a7d721b&hm=49bb60f73d2aa6cfb420b982b9196a180367797a2c0ff15176ab56baa8fb4e34&=&format=webp&quality=lossless&width=1100&height=312"  />
-</div>
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ht3322yo6f27kbu63bcxgxwk2a)
 
 ###
 
-<p data-importer="text" align="center">ɪ ɢᴇᴛ ʜɪɢʜʟʏ ᴜɴᴄᴏᴍꜰᴏʀᴛᴀʙʟᴇ ᴀʀᴏᴜɴᴅ ᴅᴏᴜʙʟᴇꜱ. ɪ ᴡɪʟʟ ʙʟᴏᴄᴋ ꜰʀᴇᴇʟʏ! <br><br>⋆.ೃ࿔.𖥔 ݁ ˖*:･༄<br><br>ɪ ᴀᴍ ᴅɪᴀɢɴᴏꜱᴇᴅ ᴘʀᴏꜰᴇꜱꜱɪᴏɴᴀʟʟʏ ᴡɪᴛʜ ᴀᴜᴛɪꜱᴍ ᴀɴᴅ ᴀᴅʜᴅ. ɪ ᴅᴏɴ'ᴛ ɢᴇᴛ ꜱᴏᴄɪᴀʟ ᴄᴜᴇꜱ!</p>
-
-###
-
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=BBERDLY.BBERDLY&right_color=lightsteelblue&left_text=%C9%A2%E1%B4%87%C9%B4%C9%AA%E1%B4%9C%EA%9C%B1%E1%B4%87%EA%9C%B1%20:%20"  />
-</div>
-
-###
-<div data-importer="image" align="center">
-<img data-importer="image" height="200" src="https://media.discordapp.net/attachments/1249192159148507136/1535824514263416882/FT7qpAAAABklEQVQDAMmUTtCvFGqRAAAAAElFTkSuQmCC.png?ex=6a792b8a&is=6a77da0a&hm=39ad111978fd7ac8cbdc99decd7440dcef32bc360a7800be2a2499574eb231b5&=&format=webp&quality=lossless"  />
+𝙜𝙤 𝙥𝙡𝙖𝙮 𝙖𝙢 𝙞 𝙣𝙞𝙢𝙖 𝙗𝙮 𝙃𝙊! 𝙜𝙖𝙢𝙚𝙨 𝙞𝙩'𝙨 𝙨𝙤 𝙜𝙤𝙤𝙙
 
 ###
