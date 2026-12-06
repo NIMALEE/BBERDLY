@@ -14,10 +14,10 @@
 
 ###
 
-<p data-importer="text" align="center"![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ht3322yo6f27kbu63bcxgxwk2a)</p>
+<div data-importer="image" align="center">[Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ht3322yo6f27kbu63bcxgxwk2a)>
 
 ###
 
-𝙜𝙤 𝙥𝙡𝙖𝙮 𝙖𝙢 𝙞 𝙣𝙞𝙢𝙖 𝙗𝙮 𝙃𝙊! 𝙜𝙖𝙢𝙚𝙨 𝙞𝙩'𝙨 𝙨𝙤 𝙜𝙤𝙤𝙙
+<p data-importer="text" align="center">𝙜𝙤 𝙥𝙡𝙖𝙮 𝙖𝙢 𝙞 𝙣𝙞𝙢𝙖 𝙗𝙮 𝙃𝙊! 𝙜𝙖𝙢𝙚𝙨 𝙞𝙩'𝙨 𝙨𝙤 𝙜𝙤𝙤𝙙</p>
 
 ###
